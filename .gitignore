@@ -1,0 +1,13 @@
+# Rust / Cargo
+target/
+**/*.rs.bk
+*.pdb
+
+# Obsidian local workspace state
+NgeProject/.obsidian/workspace.json
+NgeProject/.obsidian/workspace-mobile.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*~
